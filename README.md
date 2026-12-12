@@ -1,5 +1,7 @@
 # Dulak beUI
 
+> Fork of [maulanashalihin/dulak](https://github.com/maulanashalihin/dulak) with visuals from [beui.dev](https://beui.dev/).
+
 The Banjar word for *bored* — a deliberately boring full-stack starter.
 
 [![CI](https://github.com/maulanashalihin/dulak-beui/actions/workflows/ci.yml/badge.svg)](https://github.com/maulanashalihin/dulak-beui/actions/workflows/ci.yml)
@@ -9,8 +11,10 @@ The Banjar word for *bored* — a deliberately boring full-stack starter.
 
 A production-shaped, full-stack boilerplate: **Hono** (HTTP) + **bun:sqlite**
 (database) + **Inertia v3 / React 19** (server-driven UI with in-process SSR),
-running entirely on **Bun**, with a **beUI** motion UI (the `@beui` shadcn registry,
-components in `src/client/components/motion/`). Auth (register / login / logout / forgot-password /
+running entirely on **Bun**, with a **beUI** motion UI ([beui.dev](https://beui.dev/),
+the `@beui` shadcn registry, components in `src/client/components/motion/`).
+Backend by the upstream [dulak](https://github.com/maulanashalihin/dulak) project.
+Auth (register / login / logout / forgot-password /
 Google OAuth), roles, rate limiting, tus uploads, migrations, tests, and Docker
 are wired end to end.
 
